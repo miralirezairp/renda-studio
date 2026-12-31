@@ -1,28 +1,44 @@
-<?php get_header(); ?>
-<main id="renda-main">
-<section class="renda-hero"><div class="renda-wrap renda-hero-grid">
- <div class="renda-hero-copy"><p class="renda-kicker">BRANDING · STRATEGY · GROWTH</p><h1>رشد، اتفاقی نیست؛<br><em>طراحی می‌شود.</em></h1>
- <p class="renda-lead">در رندا، استراتژی، خلاقیت و فناوری را کنار هم می‌گذاریم تا برندها هوشمندانه‌تر رشد کنند و ارزش ماندگار بسازند.</p>
- <div class="renda-actions"><a class="renda-btn" href="<?php echo esc_url(home_url('/contact/')); ?>">شروع یک پروژه <span>↗</span></a><a class="renda-link" href="#renda-services">کشف توانمندی‌های رندا ↓</a></div>
- <p class="renda-note">از ایده تا اثرگذاری؛ یک مسیر یکپارچه.</p></div>
- <div class="renda-art" aria-label="نشان گرافیکی رندا"><div class="renda-art-top"><span>RENDA / 01</span><span>STRATEGIC CREATIVE</span></div><div class="renda-orbit"><i></i><b>R</b><small>+</small></div><div class="renda-art-bottom"><span>THINK · CREATE · GROW</span><span>ISF / IR</span></div><label>خلق ارزش، فراتر از دیده‌شدن.</label></div>
-</div><div class="renda-wrap renda-hero-foot"><span>01 — استراتژی</span><span>02 — خلاقیت</span><span>03 — رشد</span><span>SCROLL TO EXPLORE ↓</span></div></section>
-
-<section class="renda-intro"><div class="renda-wrap renda-intro-grid"><p class="renda-kicker">WHAT WE BELIEVE</p><h2>تبلیغات فقط دیده‌شدن نیست؛<br><em>باید چیزی را تغییر دهد.</em></h2><p>هر کسب‌وکار مسئله‌ای برای حل‌کردن و فرصتی برای رشد دارد. کار ما پیدا کردن نقطه اثر و تبدیل آن به تجربه‌ای روشن، خلاقانه و قابل‌اندازه‌گیری است.</p></div></section>
-
-<section class="renda-section" id="renda-services"><div class="renda-wrap"><div class="renda-heading"><div><p class="renda-kicker">WHAT WE DO</p><h2>توانمندی‌های <em>رندا</em></h2></div><p>از تصمیم‌های استراتژیک تا اجرای دقیق؛<br>همه‌چیز در یک مسیر منسجم.</p></div>
-<div class="renda-services-grid">
- <article><small>01</small><b>◈</b><h3>استراتژی و رشد</h3><p>مشاوره کسب‌وکار، عارضه‌یابی، استراتژی برند، تبلیغات و طراحی مسیر رشد.</p><a href="<?php echo esc_url(home_url('/services/')); ?>">جزئیات خدمات ↗</a></article>
- <article><small>02</small><b>✳</b><h3>هویت و طراحی</h3><p>هویت بصری، لوگو، طراحی گرافیک، محتوای شبکه‌های اجتماعی و کمپین.</p><a href="<?php echo esc_url(home_url('/services/')); ?>">جزئیات خدمات ↗</a></article>
- <article><small>03</small><b>▱</b><h3>تصویر و روایت</h3><p>ویدئوی تبلیغاتی، تیزر صنعتی، عکاسی محصول، مستند، ریلز و تولید محتوا.</p><a href="<?php echo esc_url(home_url('/services/')); ?>">جزئیات خدمات ↗</a></article>
- <article><small>04</small><b>⌘</b><h3>دیجیتال و آموزش</h3><p>طراحی وب‌سایت، سئو، مدیریت شبکه‌های اجتماعی و آموزش تخصصی نرم‌افزارها.</p><a href="<?php echo esc_url(home_url('/services/')); ?>">جزئیات خدمات ↗</a></article>
-</div></div></section>
-
-<section class="renda-work"><div class="renda-wrap"><div class="renda-heading"><div><p class="renda-kicker">SELECTED WORK</p><h2>اثر، نه فقط <em>خروجی</em></h2></div><a class="renda-link" href="<?php echo esc_url(home_url('/portfolio/')); ?>">مشاهده نمونه‌کارها ↗</a></div>
-<div class="renda-work-grid"><a href="<?php echo esc_url(home_url('/portfolio/')); ?>" class="renda-work-card work-one"><small>CASE STUDY / 01</small><strong>BRAND<br>EXPERIENCE</strong><span>استراتژی و هویت برند</span></a><a href="<?php echo esc_url(home_url('/portfolio/')); ?>" class="renda-work-card work-two"><small>VISUAL STORY / 02</small><strong>MAKE<br>IT MATTER</strong><span>کمپین و تولید محتوا</span></a><a href="<?php echo esc_url(home_url('/portfolio/')); ?>" class="renda-work-card work-three"><small>DIGITAL GROWTH / 03</small><strong>BEYOND<br>VISIBLE</strong><span>تجربه دیجیتال و رشد</span></a></div>
-<p class="renda-disclaimer">این کارت‌ها فعلاً نمونه‌های نمایشی هستند؛ پروژه‌های واقعی را از بخش نمونه‌کارها جایگزین می‌کنیم.</p></div></section>
-
-<section class="renda-quote"><div class="renda-wrap"><p class="renda-kicker">THE RENDA APPROACH</p><blockquote>«خلاقیت زمانی ارزشمند است<br>که به <em>نتیجه</em> منتهی شود.»</blockquote><span></span><p>استراتژی، خلاقیت و اجرا؛ در خدمت یک هدف مشترک.</p></div></section>
-<section class="renda-cta"><div class="renda-wrap renda-cta-inner"><div><p class="renda-kicker">LET'S BUILD WHAT'S NEXT</p><h2>برای رشد بعدی<br>آماده‌اید؟</h2></div><a class="renda-btn renda-btn-light" href="<?php echo esc_url(home_url('/contact/')); ?>">درباره پروژه‌تان صحبت کنیم ↗</a></div></section>
+<?php
+if (!defined('ABSPATH')) exit;
+get_header();
+$services = [
+ ['01','استراتژی و مشاوره','از عارضه‌یابی تا طراحی مسیر رشد؛ تصمیم‌های مهم کسب‌وکار را به برنامه اجرایی تبدیل می‌کنیم.','رشد'],
+ ['02','برندینگ و هویت بصری','جایگاه برند، شخصیت کلامی و هویت بصری منسجم برای حضوری متمایز و ماندگار.','برند'],
+ ['03','تبلیغات و کمپین','ایده‌پردازی، طراحی کمپین و اجرای تبلیغات با تمرکز بر اثر واقعی و بازدهی.','کمپین'],
+ ['04','ویدئو و تولید محتوا','تیزر صنعتی و تبلیغاتی، ریلز، مستند، عکاسی محصول و روایت تصویری برند.','مدیا'],
+ ['05','وب‌سایت و سئو','طراحی تجربه دیجیتال، توسعه وب‌سایت و بهینه‌سازی برای جذب مخاطب هدفمند.','دیجیتال'],
+ ['06','آموزش و توانمندسازی','آموزش کاربردی فتوشاپ، پریمیر و مهارت‌های تولید محتوای حرفه‌ای.','آکادمی']
+];
+?>
+<main id="renda-main" class="renda-site">
+<section class="rd-hero">
+ <div class="rd-container rd-hero-grid">
+  <div class="rd-hero-copy">
+   <div class="rd-eyebrow"><span></span> RENDA STUDIO <i> / </i> BRANDING · CREATIVE · GROWTH</div>
+   <h1>Make your brand<br><em>matter.</em><b class="rd-fa-title">برندت را به یک <span>انتخاب</span> تبدیل کن.</b></h1>
+   <p class="rd-hero-desc">رندا، استودیوی برندینگ و رشد کسب‌وکار است؛ جایی که استراتژی، خلاقیت و فناوری به هم می‌رسند تا برای برندها ارزش واقعی خلق کنند.</p>
+   <div class="rd-hero-actions"><a class="rd-btn rd-btn-gold" href="<?php echo esc_url(home_url('/contact/')); ?>">شروع یک پروژه <span>↗</span></a><a class="rd-text-link" href="#rd-services">خدمات ما <span>↓</span></a></div>
+   <div class="rd-hero-meta"><span>استراتژی دقیق</span><span>اجرای خلاق</span><span>نتیجه قابل سنجش</span></div>
+  </div>
+  <div class="rd-hero-visual">
+   <div class="rd-visual-frame"><div class="rd-visual-top"><span>R / STUDIO</span><span>CREATIVE SYSTEM 01—26</span></div>
+    <div class="rd-visual-core"><div class="rd-ring rd-ring-a"></div><div class="rd-ring rd-ring-b"></div><div class="rd-core-letter">R<span>.</span></div><div class="rd-cross rd-cross-one"></div><div class="rd-cross rd-cross-two"></div><div class="rd-orbit-dot"></div></div>
+    <div class="rd-visual-bottom"><span>THINK CLEAR. CREATE BOLD.</span><span>ISFAHAN · IRAN</span></div>
+   </div><div class="rd-float-note"><small>OUR PRINCIPLE</small><strong>Clarity<br>creates impact.</strong><i>01 / 03</i></div>
+  </div>
+ </div>
+ <div class="rd-container rd-hero-bottom"><span>INDEPENDENT CREATIVE STUDIO</span><span>STRATEGY <b>×</b> DESIGN <b>×</b> PERFORMANCE</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+<section class="rd-proof"><div class="rd-container rd-proof-grid"><div class="rd-proof-intro"><small>ONE PARTNER.<br>CONNECTED THINKING.</small><strong>از ایده تا<br>اثرگذاری.</strong></div><div class="rd-proof-item"><b>01</b><strong>فکر استراتژیک</strong><span>قبل از اجرا، مسئله را درست تعریف می‌کنیم.</span></div><div class="rd-proof-item"><b>02</b><strong>تیم چندتخصصی</strong><span>مهارت‌های مکمل در یک مسیر یکپارچه.</span></div><div class="rd-proof-item"><b>03</b><strong>نگاه نتیجه‌محور</strong><span>خروجی باید به رشد و ارزش منتهی شود.</span></div></div></section>
+<section class="rd-section rd-services" id="rd-services"><div class="rd-container"><div class="rd-section-head"><div><div class="rd-eyebrow"><span></span> WHAT WE DO / 01</div><h2>همه‌چیز از یک <em>نگاه درست</em><br>شروع می‌شود.</h2></div><p>برای هر مسئله، راه‌حل متناسب طراحی می‌کنیم؛ از تصمیم استراتژیک تا آخرین جزئیات اجرا.</p></div>
+ <div class="rd-services-grid"><?php foreach($services as $s): ?><a class="rd-service-card" href="<?php echo esc_url(home_url('/services/')); ?>"><div class="rd-card-top"><span><?php echo esc_html($s[0]); ?></span><i>↗</i></div><div class="rd-service-symbol"><?php echo esc_html($s[3]); ?></div><h3><?php echo esc_html($s[1]); ?></h3><p><?php echo esc_html($s[2]); ?></p><div class="rd-card-bottom"><span>مشاهده جزئیات</span><b>+</b></div></a><?php endforeach; ?></div>
+ </div></section>
+<section class="rd-manifesto"><div class="rd-container rd-manifesto-grid"><div class="rd-manifesto-label"><span>02 / OUR POINT OF VIEW</span><i></i><small>NOT JUST ANOTHER AGENCY</small></div><div><h2>ما فقط چیزی تولید نمی‌کنیم؛<br>دلیل <em>اثرگذاری</em> آن را طراحی می‌کنیم.</h2><p>تبلیغ بدون استراتژی، فقط هزینه است. طراحی بدون شناخت مخاطب، فقط تصویر است. در رندا هر تصمیم خلاقانه باید به یک هدف روشن وصل باشد؛ تا برند شما نه فقط دیده شود، بلکه انتخاب شود.</p><a class="rd-text-link" href="<?php echo esc_url(home_url('/about/')); ?>">بیشتر درباره رویکرد رندا <span>↗</span></a></div></div></section>
+<section class="rd-capabilities"><div class="rd-container"><div class="rd-section-head"><div><div class="rd-eyebrow"><span></span> OUR CAPABILITIES / 03</div><h2>یک اکوسیستم برای<br><em>ساختن و رشدکردن.</em></h2></div><p>تخصص‌های مختلف، زیر یک استراتژی مشترک؛ برای تجربه‌ای هماهنگ در تمام نقاط تماس برند.</p></div>
+ <div class="rd-cap-grid"><div class="rd-cap-main"><small>01 — STRATEGY</small><div class="rd-cap-graphic"><span>R</span><i></i><b></b></div><h3>جهت درست را پیدا کن.</h3><p>تحلیل کسب‌وکار، شناخت بازار و مخاطب، تدوین استراتژی برند و برنامه رشد.</p></div><div class="rd-cap-side"><article><small>02 — CREATIVE</small><h3>هویت بساز.</h3><p>برندینگ، طراحی گرافیک، کمپین و محتوای بصری.</p><span>↗</span></article><article><small>03 — PRODUCTION</small><h3>روایت کن.</h3><p>ویدئوگرافی، عکاسی تبلیغاتی و تولید محتوای حرفه‌ای.</p><span>↗</span></article><article><small>04 — DIGITAL</small><h3>توسعه بده.</h3><p>وب‌سایت، سئو، بازاریابی دیجیتال و آموزش.</p><span>↗</span></article></div></div></div></section>
+<section class="rd-process"><div class="rd-container"><div class="rd-section-head"><div><div class="rd-eyebrow"><span></span> HOW WE WORK / 04</div><h2>از مسئله تا <em>نتیجه.</em></h2></div><p>فرآیندی روشن، قابل پیگیری و متناسب با واقعیت هر کسب‌وکار.</p></div><div class="rd-process-grid"><article><b>01</b><h3>کشف و تشخیص</h3><p>شناخت وضعیت، چالش‌ها و فرصت‌های واقعی.</p></article><article><b>02</b><h3>طراحی راه‌حل</h3><p>تدوین استراتژی و تعیین مسیر اجرا.</p></article><article><b>03</b><h3>خلق و اجرا</h3><p>تبدیل ایده به تجربه و خروجی باکیفیت.</p></article><article><b>04</b><h3>اندازه‌گیری و رشد</h3><p>ارزیابی اثر، بهینه‌سازی و حرکت بعدی.</p></article></div></div></section>
+<section class="rd-work"><div class="rd-container"><div class="rd-section-head"><div><div class="rd-eyebrow"><span></span> SELECTED WORK / 05</div><h2>نتیجه را <em>ببین.</em></h2></div><a class="rd-text-link" href="<?php echo esc_url(home_url('/portfolio/')); ?>">دیدن پروژه‌ها <span>↗</span></a></div><div class="rd-work-grid"><?php $works=new WP_Query(['post_type'=>'renda_portfolio','posts_per_page'=>3]); if($works->have_posts()): while($works->have_posts()):$works->the_post(); ?><a class="rd-work-card" href="<?php the_permalink(); ?>"><div class="rd-work-image"><?php if(has_post_thumbnail()) the_post_thumbnail('large'); else echo '<span>RENDA / CASE STUDY</span>'; ?></div><div class="rd-work-info"><small>CASE STUDY</small><h3><?php the_title(); ?></h3><i>↗</i></div></a><?php endwhile; wp_reset_postdata(); else: ?><a class="rd-work-card rd-work-placeholder" href="<?php echo esc_url(home_url('/portfolio/')); ?>"><div class="rd-work-image"><span>BRAND<br>IDENTITY</span></div><div class="rd-work-info"><small>01 / BRANDING</small><h3>هویت و تجربه برند</h3><i>↗</i></div></a><a class="rd-work-card rd-work-placeholder" href="<?php echo esc_url(home_url('/portfolio/')); ?>"><div class="rd-work-image"><span>VISUAL<br>STORY</span></div><div class="rd-work-info"><small>02 / PRODUCTION</small><h3>روایت تصویری و کمپین</h3><i>↗</i></div></a><a class="rd-work-card rd-work-placeholder" href="<?php echo esc_url(home_url('/portfolio/')); ?>"><div class="rd-work-image"><span>DIGITAL<br>GROWTH</span></div><div class="rd-work-info"><small>03 / DIGITAL</small><h3>تجربه دیجیتال و رشد</h3><i>↗</i></div></a><?php endif; ?></div></div></section>
+<section class="rd-insights"><div class="rd-container rd-insights-inner"><div><div class="rd-eyebrow"><span></span> RENDA INSIGHTS / 06</div><h2>فقط اجرا نکن.<br><em>هوشمندانه‌تر فکر کن.</em></h2><p>نگاه‌ها، تجربه‌ها و ایده‌هایی درباره برند، تبلیغات، بازاریابی و رشد کسب‌وکار.</p><a class="rd-btn rd-btn-outline" href="<?php echo esc_url(home_url('/news/')); ?>">مطالعه دیدگاه‌ها <span>↗</span></a></div><div class="rd-insights-mark"><span>R</span><small>THINK / LEARN / EVOLVE</small></div></div></section>
+<section class="rd-cta"><div class="rd-container rd-cta-inner"><div><div class="rd-eyebrow"><span></span> HAVE A CHALLENGE?</div><h2>بیایید چیزی بسازیم<br>که <em>اهمیت دارد.</em></h2><p>اگر برای رشد کسب‌وکارتان به یک نگاه تازه نیاز دارید، از همین‌جا شروع کنیم.</p></div><a class="rd-btn rd-btn-dark" href="<?php echo esc_url(home_url('/contact/')); ?>">درباره پروژه صحبت کنیم <span>↗</span></a></div></section>
 </main>
 <?php get_footer(); ?>
