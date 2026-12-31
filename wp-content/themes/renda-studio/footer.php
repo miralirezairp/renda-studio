@@ -1,6 +1,3 @@
-<?php if ( ! defined( 'ABSPATH' ) ) exit; ?>
-<footer class="renda-footer"><div class="renda-wrap">
- <div class="renda-footer-top"><div><a class="renda-logo" href="<?php echo esc_url(home_url('/')); ?>"><b>R</b><span>RENDA<small>STUDIO</small></span></a><p>استودیوی برندینگ و رشد کسب‌وکار</p></div><strong>ایده را به <em>ارزش</em> تبدیل می‌کنیم.</strong></div>
- <div class="renda-footer-bottom"><span>© <?php echo esc_html( wp_date('Y') ); ?> Renda Studio</span><a href="<?php echo esc_url(home_url('/contact/')); ?>">برای شروع گفتگو ↗</a></div>
-</div></footer>
+<?php if (!defined('ABSPATH')) exit; ?>
+<footer class="rd-footer"><div class="rd-container"><div class="rd-footer-main"><div><a class="rd-logo" href="<?php echo esc_url(home_url('/')); ?>"><span class="rd-logo-mark">R<span>.</span></span><span class="rd-logo-word">RENDA<small>STUDIO</small></span></a><p>استودیوی برندینگ و رشد کسب‌وکار<br>استراتژی، خلاقیت و فناوری در یک مسیر.</p></div><div class="rd-footer-nav"><small>EXPLORE</small><a href="<?php echo esc_url(home_url('/services/')); ?>">خدمات</a><a href="<?php echo esc_url(home_url('/portfolio/')); ?>">نمونه‌کارها</a><a href="<?php echo esc_url(home_url('/about/')); ?>">درباره رندا</a><a href="<?php echo esc_url(home_url('/contact/')); ?>">تماس با ما</a></div><div class="rd-footer-statement">Good ideas<br>deserve <em>great execution.</em><span>ایده خوب، اجرای درخشان می‌خواهد.</span></div></div><div class="rd-footer-bottom"><span>© <?php echo esc_html(wp_date('Y')); ?> RENDA STUDIO. ALL RIGHTS RESERVED.</span><span>BUILT WITH INTENTION.</span></div></div></footer>
 <?php wp_footer(); ?></body></html>
