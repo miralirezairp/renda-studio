@@ -1,24 +1,38 @@
-# Renda Studio
+# Renda Studio — WordPress child theme
 
-Custom WordPress build for Renda Studio, using a Blocksy child theme and a companion functionality plugin.
+A custom Persian RTL website for Renda Studio, built as a Blocksy child theme. The visual direction follows the dark editorial layout and modular section structure of the Blocksy Codespot starter site, adapted to Renda's charcoal, warm-gold and off-white identity.
 
 ## Repository structure
-- `wp-content/themes/renda-studio/` — responsive Renda Studio child theme.
-- `wp-content/plugins/renda-core/` — Services and Portfolio content types.
+- `wp-content/themes/renda-studio/` — child theme, responsive layouts, page templates and assets.
+- `wp-content/plugins/renda-core/` — Services and Portfolio custom post types.
 
-## Install on the local WordPress site
-1. Keep Blocksy and Blocksy Companion installed and active.
-2. Copy `wp-content/themes/renda-studio` into your WordPress `wp-content/themes/` folder.
-3. Copy `wp-content/plugins/renda-core` into your WordPress `wp-content/plugins/` folder.
-4. Activate **Renda Core** in Plugins.
-5. Activate **Renda Studio** in Appearance → Themes.
-6. Visit Settings → Permalinks and click Save Changes once.
-7. Assign your navigation menu under Appearance → Menus / Editor menu locations.
+## Install / update on WordPress Studio
+1. Keep **Blocksy** and **Blocksy Companion** installed.
+2. Download the latest ZIP from the repository's main branch.
+3. Open the extracted folder and copy `wp-content/themes/renda-studio` into your site's `wp-content/themes/` folder, replacing the older `renda-studio` folder.
+4. Keep the existing `renda-core` plugin active. If it is not installed yet, copy `wp-content/plugins/renda-core` into `wp-content/plugins/` and activate it.
+5. In Appearance → Themes, confirm **Renda Studio** is active.
+6. Visit Settings → Permalinks and click **Save Changes** once.
+7. Confirm the WordPress homepage is configured as intended and assign the primary navigation menu under Appearance → Menus.
 
-The Blocksy parent theme must remain installed. This repository does not automatically sync with the local WordPress installation.
+## Included page templates
+- Home page
+- Services: `/services/`
+- About: `/about/` and imported alias `/about-us/`
+- Contact: `/contact/` and imported alias `/contact-us/`
+- Academy: `/academy/`
+- Insights/news: `/news/`
+- Portfolio and service archives and single-item layouts
 
-## Design system
-Charcoal black, warm gold, off-white, restrained editorial typography, Persian RTL layout, responsive navigation, and generous spacing.
+WordPress uses these templates when the page slug matches. Existing imported pages with different slugs may need their slug changed to the matching path.
 
-## Notes
-The initial homepage includes illustrative portfolio tiles. Replace these with real client-approved case studies before publishing. Contact links and page slugs are placeholders and should be checked against the final site structure.
+## Design and content notes
+- Persian RTL layout, responsive navigation and mobile layouts.
+- Charcoal / black, warm gold and off-white palette.
+- CSS-generated visual motifs are used where the original starter uses decorative graphics.
+- Portfolio cards use real published Renda Portfolio entries when available; otherwise they show illustrative placeholders. Replace placeholders with approved project images and case studies before launch.
+- The contact page is ready to accept page content or a Fluent Forms shortcode. Add the actual form from the WordPress editor and verify the recipient address.
+- This is a Renda-specific adaptation of the Codespot layout, not a pixel-identical clone of the original demo.
+
+## Local development
+The repository does not automatically sync with WordPress Studio. Changes committed here must be copied into the local WordPress theme folder or deployed through a configured Git workflow.
