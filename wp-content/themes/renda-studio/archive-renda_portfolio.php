@@ -1,7 +1,1 @@
-<?php get_header(); ?>
-<main id="renda-main" class="renda-listing"><div class="renda-wrap">
-<header class="renda-listing-head"><p class="renda-kicker">SELECTED WORK</p><h1>نمونه‌کارهای <em>رندا</em></h1><p>پروژه‌ها و تجربه‌هایی که ایده را به اثر تبدیل کرده‌اند.</p></header>
-<div class="renda-listing-grid"><?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>
-<article class="renda-listing-card"><a href="<?php the_permalink(); ?>"><?php if ( has_post_thumbnail() ) { the_post_thumbnail( 'large' ); } ?><div><h2><?php the_title(); ?></h2><?php if ( has_excerpt() ) { the_excerpt(); } ?><span>مشاهده پروژه ↗</span></div></a></article>
-<?php endwhile; the_posts_pagination(); else : ?><p>هنوز نمونه‌کاری منتشر نشده است.</p><?php endif; ?></div>
-</div></main><?php get_footer(); ?>
+<?php if(!defined('ABSPATH'))exit;get_header();?><main id="renda-main" class="rd-inner-page"><section class="rd-inner-hero"><div class="rd-container"><div class="rd-eyebrow"><span></span> SELECTED WORK / RENDA</div><h1>پروژه‌هایی با <em>اثر واقعی.</em></h1><p>نمونه‌هایی از استراتژی، طراحی و اجرا در کنار هم.</p></div></section><section class="rd-container rd-inner-content"><div class="rd-work-grid"><?php if(have_posts()):while(have_posts()):the_post();?><a class="rd-work-card" href="<?php the_permalink();?>"><div class="rd-work-image"><?php if(has_post_thumbnail())the_post_thumbnail('large');else:?><span>RENDA / CASE STUDY</span><?php endif;?></div><div class="rd-work-info"><small>CASE STUDY</small><h3><?php the_title();?></h3><i>↗</i></div></a><?php endwhile;the_posts_pagination();else:?><p>هنوز نمونه‌کاری منتشر نشده است.</p><?php endif;?></div></section></main><?php get_footer();?>
