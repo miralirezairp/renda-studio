@@ -1,7 +1,1 @@
-<?php get_header(); ?>
-<main id="renda-main" class="renda-listing"><div class="renda-wrap">
-<header class="renda-listing-head"><p class="renda-kicker">OUR CAPABILITIES</p><h1>خدمات <em>رندا</em></h1><p>استراتژی، طراحی، تولید و رشد در یک مسیر یکپارچه.</p></header>
-<div class="renda-listing-grid"><?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>
-<article class="renda-listing-card"><a href="<?php the_permalink(); ?>"><?php if ( has_post_thumbnail() ) { the_post_thumbnail( 'large' ); } ?><div><h2><?php the_title(); ?></h2><?php the_excerpt(); ?><span>جزئیات خدمت ↗</span></div></a></article>
-<?php endwhile; the_posts_pagination(); else : ?><p>هنوز خدمتی ثبت نشده است.</p><?php endif; ?></div>
-</div></main><?php get_footer(); ?>
+<?php if(!defined('ABSPATH'))exit;get_header();?><main id="renda-main" class="rd-inner-page"><section class="rd-inner-hero"><div class="rd-container"><div class="rd-eyebrow"><span></span> WHAT WE DO / RENDA</div><h1>خدمات برای <em>ساختن ارزش.</em></h1><p>استراتژی، طراحی، تولید و رشد در یک مسیر یکپارچه.</p></div></section><section class="rd-container rd-inner-content"><div class="rd-inner-service-grid"><?php if(have_posts()):while(have_posts()):the_post();?><article><small>RENDA / SERVICE</small><h2><?php the_title();?></h2><p><?php echo esc_html(get_the_excerpt()?:wp_trim_words(get_the_content(),25));?></p><a href="<?php the_permalink();?>">جزئیات خدمت ↗</a></article><?php endwhile;the_posts_pagination();else:?><p>هنوز خدمتی ثبت نشده است.</p><?php endif;?></div></section></main><?php get_footer();?>
